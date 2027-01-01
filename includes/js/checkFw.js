@@ -27,6 +27,8 @@ function CheckFW() {
             var major = dotIndex !== -1 ? fwVersion.substring(0, dotIndex) : fwVersion;
             if (user.ps4Fw >= 4.50 && user.ps4Fw <= 5.07) major = '450-507';
             if (user.ps4Fw == 14.00 || user.ps4Fw == 14.02) major = '140x';
+            if (user.ps4Fw == 14.04) major = '1404';
+            if (user.ps4Fw == 14.05) major = '1405';
             var el = document.getElementById('fw' + major);
             if (el) el.classList.add('fwSelected');
 
@@ -183,16 +185,21 @@ function updateExploitChainVisibility(fwVersion) {
         ui.exploitChainLabel.textContent = getChainLabel(user.exploitChain);
     }
 
-    toggleVisibility('modularLapseExp',       isChainSupported(EXPLOIT_CHAINS.PSFREE_MODULAR, fwNum));
-    toggleVisibility('bundleLapseExp',        isChainSupported(EXPLOIT_CHAINS.PSFREE_BUNDLE, fwNum));
-    toggleVisibility('badHoistExp',           isChainSupported(EXPLOIT_CHAINS.BADHOIST, fwNum));
-    toggleVisibility('cssFontFaceNetCtrlExp', isChainSupported(EXPLOIT_CHAINS.CSSFONTFACE_NETCTRL, fwNum));
-    toggleVisibility('cssFontFaceLapseExp',   isChainSupported(EXPLOIT_CHAINS.CSSFONTFACE_LAPSE, fwNum));
-    toggleVisibility('slopKitLapseExp',       isChainSupported(EXPLOIT_CHAINS.SLOPKIT_LAPSE, fwNum));
-    toggleVisibility('slopKitNetCtrlExp',     isChainSupported(EXPLOIT_CHAINS.SLOPKIT_NETCTRL, fwNum));
-    toggleVisibility('relapseExp',            isChainSupported(EXPLOIT_CHAINS.RELAPSE, fwNum));
-    toggleVisibility('bpfDoubleFreeExp',      isChainSupported(EXPLOIT_CHAINS.BPF_DOUBLE_FREE, fwNum));
-    toggleVisibility('slopkitAfterglowExp',   isChainSupported(EXPLOIT_CHAINS.SLOPKIT_AFTERGLOW, fwNum));
-    toggleVisibility('wobkotLapseExp',        isChainSupported(EXPLOIT_CHAINS.WOBKOT_LAPSE, fwNum));
-    toggleVisibility('wobkotAfterglowExp',    isChainSupported(EXPLOIT_CHAINS.WOBKOT_AFTERGLOW, fwNum));
+    // show all exploits in devMode
+    if (devMode) return;
+    toggleVisibility('modularLapseExp',                 isChainSupported(EXPLOIT_CHAINS.PSFREE_MODULAR, fwNum));
+    toggleVisibility('bundleLapseExp',                  isChainSupported(EXPLOIT_CHAINS.PSFREE_BUNDLE, fwNum));
+    toggleVisibility('badHoistExp',                     isChainSupported(EXPLOIT_CHAINS.BADHOIST, fwNum));
+    toggleVisibility('cssFontFaceNetCtrlExp',           isChainSupported(EXPLOIT_CHAINS.CSSFONTFACE_NETCTRL, fwNum));
+    toggleVisibility('cssFontFaceLapseExp',             isChainSupported(EXPLOIT_CHAINS.CSSFONTFACE_LAPSE, fwNum));
+    toggleVisibility('slopKitLapseExp',                 isChainSupported(EXPLOIT_CHAINS.SLOPKIT_LAPSE, fwNum));
+    toggleVisibility('slopKitNetCtrlExp',               isChainSupported(EXPLOIT_CHAINS.SLOPKIT_NETCTRL, fwNum));
+    toggleVisibility('relapseExp',                      isChainSupported(EXPLOIT_CHAINS.RELAPSE, fwNum));
+    toggleVisibility('bpfDoubleFreeExp',                isChainSupported(EXPLOIT_CHAINS.BPF_DOUBLE_FREE, fwNum));
+    toggleVisibility('slopkitAfterglowExp',             isChainSupported(EXPLOIT_CHAINS.SLOPKIT_AFTERGLOW, fwNum));
+    toggleVisibility('wobkotLapseExp',                  isChainSupported(EXPLOIT_CHAINS.WOBKOT_LAPSE, fwNum));
+    toggleVisibility('wobkotAfterglowExp',              isChainSupported(EXPLOIT_CHAINS.WOBKOT_AFTERGLOW, fwNum));
+    toggleVisibility('cssFontFaceAfterglow6xxExp',      isChainSupported(EXPLOIT_CHAINS.CSSFONTFACE_AFTERGLOW_6XX, fwNum));
+    toggleVisibility('slopkitBlackpoolExp',             isChainSupported(EXPLOIT_CHAINS.SLOPKIT_BLACKPOOL, fwNum));
+    toggleVisibility('exlpoExp',                        isChainSupported(EXPLOIT_CHAINS.EXLPO, fwNum));
 }

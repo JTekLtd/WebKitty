@@ -49,6 +49,7 @@ This table indicates firmware versions for which the *current version* of this r
 | :--- | :---: | :--- |
 | **Have A Bad Time & <br> Stack Unitialized Read** | Bpf Double Free | 4.50 - 5.07 |
 | **Bad Hoist** | sleirsgoevy's kexploit | 6.70 - 6.72 |
+| **CSSFontFace** | Afterglow | 6.00 - 6.72 |
 | **PSFree** | Lapse | 7.00 - 9.60 |
 | **CSSFontFace** | Lapse | 7.00 - 11.02 |
 | **CSSFontFace** | Netctrl | 9.00 - 11.02 |
@@ -58,7 +59,9 @@ This table indicates firmware versions for which the *current version* of this r
 | **Slopkit**     | Netctrl  |  12.50 - 13.00 |
 | **Slopkit**     | Relapse  |  12.50 - 13.52 |
 | **Slopkit**     | Afterglow  |  14.00 - 14.02 |
-| **Payload Loader** | - | 5.05 - latest |
+| **Slopkit**     | Blackpool  |  14.04 |
+| **-**     | -  |  14.05 |
+| **HEN Payload Loader** | - | 5.05 - latest |
 
 ---
 
@@ -183,19 +186,20 @@ AGPL-3.0-or-later (see [LICENSE](LICENSE)). Part of this repo belongs to the gro
 - **Al-Azif:** For the modular (multi-file) PSFree Lapse and AIO workaround implementations.
 - **anonymous:** For PS4 firmware kernel dumps.
 - **Dr.Yenyen:** For intensive multi-firmware testing.
-- **Egycnq:** Porting Netctrl to slopkit.
 - **Feyzee61:** For the PSFree lapse bundle (single file) and 6.7x exploit implementations.
 - **Fire30:** For Bad Hoist userland exploit.
 - **GattoDev:** For the WebKitty logo.
-- **Jordy and Sonic-Iso:** Original Slopkit project.
+- **Jordy and Sonic-Iso:** Original AI Slopkit project.
 - **Nathan Fargo and ufm42:** For CSSFontFace userland exploit.
 - **Payload developers:** For their payloads.
 - **Nazky:** For being the first host I took a peek at.
 - **qwertyoruiopz:** for BPF Double Free
-- **Raw Game:** For implementing a PS4 port for the Slopkit Lapse and Netctrl and also SlopKit Relapse.
+- **Raw Game:** For AI implementing a PS4 port for the Slopkit Lapse and Netctrl and also SlopKit Relapse.
 - **sleirsgoevy:** For 6.7x kernel exploit. 
 - **TheFlow:** For Netctrl kernel exploit.
 - **ufm42:** For CSSFontFace Netctrl and Lapse and Wobkot Lapse and Afterglow implementations.
-- **m0zz:** For slopkit afterglow implementation
+- **m0zz:** For slopkit afterglow AI implementation
+- **saudid0s and Mansour:** For slopkit blackpool AI implementation
+- **Mansour:** for the source of 14.05 jailbreak
 
 Check the appropriate files for any **extra** contributors. Unless otherwise stated, everything here can also be credited to us.
